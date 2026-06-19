@@ -217,4 +217,4 @@ Through this project, I learned:
 
 📧 [contact.sugumarai@gmail.com](mailto:contact.sugumarai@gmail.com)
 
-⭐ If you found this project useful, please consider giving it a star on GitHub.
+
